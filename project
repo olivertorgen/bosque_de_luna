@@ -1,0 +1,9 @@
+Lógica de finales (ejemplo de función)
+def decide_final(state):
+    h = state.harmony
+    c = state.chaos
+    if h >= 70 and c <= 40:
+        return "armonioso"
+    if c > 60:
+        return "caotico"
+    return "neutro"
